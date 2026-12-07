@@ -1,0 +1,64 @@
+
+/* Labels */
+.remorque-modal .form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #344054;
+    margin-bottom: 8px;
+}
+
+/* Inputs */
+.remorque-input {
+    min-height: 44px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #344054;
+    transition: all 0.2s ease;
+}
+
+.remorque-input::placeholder {
+    color: #98a2b3;
+}
+
+.remorque-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* Footer */
+.remorque-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Submit button */
+.remorque-submit-btn {
+    min-height: 42px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.remorque-form-footer .btn-light {
+    min-height: 42px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .remorque-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .remorque-form-footer button {
+        width: 100%;
+    }
+}

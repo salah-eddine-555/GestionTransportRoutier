@@ -1,0 +1,74 @@
+
+/* Overlay */
+.remorque-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(3px);
+}
+
+/* Modal */
+.remorque-modal {
+    width: 100%;
+    max-width: 650px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    animation: modalAppear 0.2s ease-out;
+}
+
+/* Header */
+.remorque-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 26px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.remorque-modal-header h5 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #212529;
+}
+
+.remorque-modal-header small {
+    color: #6c757d;
+    font-size: 13px;
+}
+
+/* Body */
+.remorque-modal-body {
+    padding: 26px;
+}
+
+/* Animation */
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-15px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .remorque-modal {
+        max-width: 100%;
+    }
+
+    .remorque-modal-header,
+    .remorque-modal-body {
+        padding: 18px;
+    }
+}
