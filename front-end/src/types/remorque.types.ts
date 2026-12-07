@@ -28,3 +28,18 @@ export type RemorqueResponse = {
     data : Remorque;
 }
 
+export type RemorqueModalProps = {
+    isOpen: boolean;
+    mode: 'create' | 'edit';
+    remorque: Remorque | null;
+    onClose: () => void;
+    onSubmit: (data: CreateRemorque | UpdateRemorque) => void;
+}
+
+export type RemorqueFormProps = {
+    mode: 'create'| 'edit';
+    remorque: Remorque | null;
+    onSubmit: (data: CreateRemorque | UpdateRemorque) => void;
+    onCancel: () => void;
+}
+

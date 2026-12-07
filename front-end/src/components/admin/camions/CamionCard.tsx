@@ -1,7 +1,7 @@
 
 import type { CamionCardProps } from '../../../types/camion.types';
 
-function CamionCard({ camion, onDelete, onEdit}: CamionCardProps) {
+function CamionCard({ camion, onDelete, onEdit, onDetail}: CamionCardProps) {
 
     const isAvailable = camion.etat === 'disponible';
 
@@ -100,7 +100,7 @@ function CamionCard({ camion, onDelete, onEdit}: CamionCardProps) {
                         type="button"
                         className="btn btn-outline-primary btn-sm flex-fill"
                         title="Voir les détails"
-                        onClick={() => console.log('Détails :', camion._id)}
+                        onClick={() => onDetail(camion._id)}
                     >
                         <i className="bi bi-eye me-1"></i>
                         Détails

@@ -1,0 +1,203 @@
+
+.archive-btn {
+    color: #d97706;
+    background-color: #fffbeb;
+    border: 1px solid #fde68a;
+    transition: all 0.2s ease;
+}
+
+.archive-btn:hover {
+    color: #ffffff;
+    background-color: #d97706;
+    border-color: #d97706;
+}
+
+
+.remorque-container {
+    width: 100%;
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+}
+
+.remorque-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.remorque-header h2 {
+    margin: 0 0 6px;
+    color: #1e293b;
+    font-size: 22px;
+}
+
+.remorque-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.remorque-count {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.remorque-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.remorque-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.remorque-table thead {
+    background: #f8fafc;
+}
+
+.remorque-table th {
+    padding: 16px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.remorque-table td {
+    padding: 16px;
+    border-top: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
+
+.remorque-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.registration,
+.kilometrage,
+.creation-date {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.registration {
+    color: #1e293b;
+}
+
+.registration svg {
+    color: #64748b;
+}
+
+.kilometrage,
+.creation-date {
+    color: #64748b;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-available {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-maintenance {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.actions-column {
+    text-align: center;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.details-btn {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.details-btn:hover {
+    background: #dbeafe;
+}
+
+.edit-btn {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.edit-btn:hover {
+    background: #fde68a;
+}
+
+.archive-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.archive-btn:hover {
+    background: #fecaca;
+}
+
+.empty-state {
+    padding: 45px !important;
+    text-align: center;
+    color: #94a3b8 !important;
+}
+
+.empty-state svg {
+    margin: auto;
+}
+
+.empty-state p {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .remorque-container {
+        padding: 12px;
+    }
+
+    .remorque-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+}

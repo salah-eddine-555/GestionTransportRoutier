@@ -5,6 +5,7 @@ import type {AuthContextType, AuthProviderProps, JWTDecode} from '../types/auth.
 export const AuthContext = createContext<AuthContextType | null>(null);
 
 export function AuthProvider({children}: AuthProviderProps){
+    
     const [user, setUser] = useState<JWTDecode | null>(() => {
         const savedUser = sessionStorage.getItem('user');
 

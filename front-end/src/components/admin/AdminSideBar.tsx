@@ -56,6 +56,8 @@ function AdminSideBar() {
                 <NavLink to="users" className="nav-link text-white text-start">  
                         <i className="bi bi-people me-2"></i>Gestion des utilisateurs
                 </NavLink>
+                <NavLink to="remorques" className="nav-link text-white text-start"> Gestion des remorques</NavLink>
+                <NavLink to="trajets" className="nav-link text-white text-start"> Gestion des trajets</NavLink>
                   
 
             </nav>

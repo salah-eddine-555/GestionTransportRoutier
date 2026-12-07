@@ -6,6 +6,12 @@
   import ProtectedRoute from '../src/routes/ProtectedRoute';
   import { AuthProvider } from './context/AuthContext';
   import {useAuth} from './hooks/useAuth';
+  import RemorqueListPage from './components/admin/remorque/RemorqueListPage';
+  import RemorqueDetails from './components/admin/remorque/RemorqueDetails';
+  import CamionDetails from './components/admin/camions/CamionDetails';
+  import TrajetList from './components/admin/trajets/TrajetList';
+  import { Provider } from "react-redux";
+  import {store} from './redux/store';
 
   // import Register from './components/Auth/Register';
 
@@ -42,7 +48,11 @@ function AppRoutes() {
             >
                   <Route index element={<h2>Dashboard-admin</h2>} />
                   <Route path="camions" element={<CamionList />} />
+                  <Route path="remorques" element={<RemorqueListPage />} />
                   <Route path="users" element={<h2>Gestion utilisateurs </h2>} />
+                  <Route path="remorques/:id" element={<RemorqueDetails />}/>
+                  <Route path="camions/:id" element={<CamionDetails />} />
+                  <Route path="trajets" element={<TrajetList />}/>
 
             </Route>
 
@@ -71,9 +81,12 @@ function AppRoutes() {
   function App() {
 
     return (
-      <AuthProvider>
-          <AppRoutes />
-      </AuthProvider>
+        <Provider store={store}>
+            <AuthProvider>
+                <AppRoutes />
+            </AuthProvider>
+        </Provider>
+      
     )
   }
 

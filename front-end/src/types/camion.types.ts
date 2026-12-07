@@ -26,5 +26,6 @@ export type CamionCardProps = {
     camion: Camion;
     onDelete: (id: string) => void;
     onEdit: (id: string) => void;
+    onDetail: (id: string) => void;
 }
 

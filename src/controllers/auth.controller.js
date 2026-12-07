@@ -22,6 +22,8 @@ export const register = async(req, res) => {
             firstname, lastname, email, role : "chauffeur",
             password: encyptPassword
         });
+
+        // console.log(user);   return;
         // const existeUser = await User.find({email: email});
 
         // const token  = jwt.sign({userId: user._id, role: user.role}, process.env.ACCESS_TOKEN_SECRET, {expiresIn: "1h"});

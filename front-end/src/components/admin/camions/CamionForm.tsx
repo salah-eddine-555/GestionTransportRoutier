@@ -27,7 +27,7 @@ function CamionForm({mode, onClose, onSubmit, initialData}: camionFormProps){
 
             setFormData(prev => ({
                 ...prev,
-                [name]: name === 'kilometrage'?(value === ''? 0 : Number(value))   :value
+                [name]: name === 'kilometrage'?(value === ''? 0 : Number(value))   : value
                 }
                 )
             );

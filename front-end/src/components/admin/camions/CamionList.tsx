@@ -1,5 +1,6 @@
 
 import { useState, useEffect } from 'react';
+import {useNavigate} from 'react-router-dom';
 import CamionForm from './CamionForm';
 import CamionCard from './CamionCard';
 import type { Camion, CamionFormMode } from '../../../types/camion.types';
@@ -11,6 +12,8 @@ function CamionList() {
     const [selectedCamion, setSelectedCamion] = useState<Camion | null>(null);
     const [loading, setLoading] = useState(false);
     const [mode, setMode] = useState<CamionFormMode>('create');
+
+    const navigate = useNavigate();
 
     const handleOpenModalCreate = () => {
         setMode('create');
@@ -79,6 +82,10 @@ function CamionList() {
       
     }
 
+    const handleDetail  = (id: string) => {
+        navigate(`/admin/camions/${id}`)
+    }
+
     return (
         <div className="container-fluid py-4 px-md-4">
 
@@ -122,7 +129,7 @@ function CamionList() {
                 <CamionForm
                     key={selectedCamion?._id ?? 'create'}
                     mode={mode}
-                    initialData={selectedCamion ?? undefined}
+                    initialData={selectedCamion}
                     onClose={() => setShowModal(false)}
                     onSubmit={handleSubmit}
                 />
@@ -148,7 +155,7 @@ function CamionList() {
                         Récupération des camions...
                     </p>
                 </div>
-            ) : camions.length === 0 ? (
+            ) : camions?.length === 0 ? (
 
                 <div className="bg-white border rounded-4 shadow-sm text-center py-5 px-3">
 
@@ -180,12 +187,12 @@ function CamionList() {
 
                 <div className="row g-4">
 
-                    {camions.map(camion => (
+                    {camions?.map(camion => (
                         <div
                             className="col-12 col-md-6 col-xl-4"
                             key={camion._id}
                         >
-                            <CamionCard camion={camion} onDelete={handleDelete} onEdit={handleOpenModalEdit} />
+                            <CamionCard camion={camion} onDelete={handleDelete} onEdit={handleOpenModalEdit} onDetail={handleDetail} />
                         </div>
                     ))}
 
